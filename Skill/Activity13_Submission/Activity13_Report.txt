@@ -1,0 +1,16 @@
+
+TENSORRT ENGINE BUILD SETTINGS
+
+Model: YOLOv8 Nano
+Input Resolution: 640 x 640
+Batch Size: 1
+Precision: FP16
+Workspace: 4 GB
+Device: NVIDIA GPU (Tesla T4)
+Format: TensorRT Engine
+
+Verification:
+Engine File: Generated
+Engine Loading: Successful
+Sample Inference: Executed
+Object Detection: Verified

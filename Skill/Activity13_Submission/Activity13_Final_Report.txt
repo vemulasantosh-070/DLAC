@@ -1,0 +1,47 @@
+
+ACTIVITY 13: TENSORRT ENGINE BUILDING AND INFERENCE
+
+1. AIM:
+To build a TensorRT engine and perform sample inference
+to verify valid object detections.
+
+2. TECHNOLOGY USED:
+- Google Colab
+- Python
+- NVIDIA CUDA
+- TensorRT
+- YOLOv8
+- ONNX
+
+3. MODEL DETAILS:
+Model: YOLOv8 Nano
+Input Resolution: 640 x 640
+Batch Size: 1
+Precision: FP16
+Workspace: 4 GB
+Device: NVIDIA GPU
+
+4. IMPLEMENTATION:
+- Checked GPU compatibility.
+- Installed required libraries.
+- Downloaded pretrained YOLOv8 model.
+- Exported the model to ONNX.
+- Built the TensorRT engine.
+- Loaded the generated engine.
+- Executed sample object detection.
+
+5. VERIFICATION:
+- Checked engine file generation.
+- Checked engine loading.
+- Performed sample inference.
+- Inspected detection bounding boxes.
+- Recorded confidence scores.
+
+6. RESULT:
+The activity verifies the TensorRT engine
+building and inference workflow through
+sample object detection.
+
+7. CONCLUSION:
+TensorRT helps optimize deep learning models
+for faster inference on NVIDIA GPUs.
